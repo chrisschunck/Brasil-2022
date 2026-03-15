@@ -7,13 +7,13 @@ Gerar estatísticas e gráficos sobre os jogos do Brasil, incluindo:
 - Evolução dos gols ao longo do tempo
 - Comparação por adversário
 - Visualização de vitórias, empates e derrotas
-- 
+  
 ## ⚙️ Tecnologias
 - Python 3.11+
 - Pandas
 - Matplotlib
 - Git/GitHub
-- 
+  
 ## 📂 Funcionalidades
 - Carregamento de dados via CSV
 - Cálculo da média de gols
